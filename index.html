@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="icon" href="ds.svg" />
+    <title>Dhayalaprabu S | Java &amp; AI Portfolio</title>
+    <link rel="canonical" href="https://dhayalaprabu.github.io/dhayalprabu_portfolio/" />
+    <meta
+      name="description"
+      content="I’m Dhayalaprabu S, an AI and Data Science student in Chennai. Explore seven projects in transit, healthcare, AI and GPU computing."
+    />
+    <meta name="author" content="Dhayalaprabu S" />
+    <meta name="theme-color" content="#164afa" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://dhayalaprabu.github.io/dhayalprabu_portfolio/" />
+    <meta property="og:title" content="Dhayalaprabu S | Java &amp; AI Portfolio" />
+    <meta
+      property="og:description"
+      content="I’m Dhayalaprabu S, an AI and Data Science student in Chennai. Explore seven projects in transit, healthcare, AI and GPU computing."
+    />
+    <meta
+      property="og:image"
+      content="https://dhayalaprabu.github.io/dhayalprabu_portfolio/preview.jpg"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:alt" content="Dhayalaprabu S — Java, Python and AI projects in Chennai" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Dhayalaprabu S | Java &amp; AI Portfolio" />
+    <meta
+      name="twitter:description"
+      content="I’m Dhayalaprabu S, an AI and Data Science student in Chennai. Explore seven projects in transit, healthcare, AI and GPU computing."
+    />
+    <meta
+      name="twitter:image"
+      content="https://dhayalaprabu.github.io/dhayalprabu_portfolio/preview.jpg"
+    />
+    <meta name="twitter:image:alt" content="Dhayalaprabu S — Java, Python and AI projects in Chennai" />
+    <script>
+      let theme = 'dark'
+      try {
+        theme = localStorage.getItem('portfolio-theme-v2') || theme
+      } catch {}
+      document.documentElement.dataset.theme = theme
+    </script>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="main.js"></script>
+  </head>
+  <body id="home">
+    <a class="skip" href="#main">Skip to content</a>
+    <div id="reading" aria-hidden="true"></div>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="#home"
+          ><img src="ds.svg" alt="" width="32" height="32" /> Dhayalaprabu<span>.</span></a
+        >
+        <nav>
+          <a href="#home" class="active" aria-current="location">Home</a><a href="#projects">Projects</a
+          ><a href="#about">About</a><a href="#contact">Contact</a>
+        </nav>
+        <button id="mode" type="button" aria-label="Dark mode" aria-pressed="false">
+          <svg aria-hidden="true" viewBox="0 0 24 24">
+            <path d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z" />
+          </svg>
+          <svg aria-hidden="true" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5" />
+          </svg></button
+        ><button
+          class="btn resume"
+          type="button"
+          aria-haspopup="dialog"
+          aria-controls="cv"
+          aria-label="Preview résumé"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M5 3h9l5 5v13H5zM14 3v6h5M9 13h6m-6 4h5" /></svg
+          >Résumé</button
+        ><button id="menu" aria-label="Navigation menu" aria-expanded="false">☰</button>
+      </div>
+    </header>
+    <main id="main">
+      <section class="wrap hero">
+        <div>
+          <div class="available">Available for internships now</div>
+          <h1>Hi, I’m<br /><span>Dhayalaprabu S.</span></h1>
+
+          <p>
+            I’m an AI &amp; Data Science student. I build software with <strong>Java and Python</strong> to
+            help people navigate Chennai’s metro and track their place in a hospital queue.
+          </p>
+          <div class="actions">
+            <a class="btn primary" href="#projects">View projects</a
+            ><a class="btn" href="#contact"
+              ><svg viewBox="0 0 24 24">
+                <rect x="2" y="4" width="20" height="16" rx="3" />
+                <path d="m3 6 9 7 9-7" /></svg
+              >Get in touch</a
+            >
+          </div>
+          <div class="social">
+            <a href="https://github.com/Dhayalaprabu" aria-label="GitHub"
+              ><svg viewBox="0 0 24 24">
+                <path
+                  fill="currentColor"
+                  stroke="none"
+                  d="M12 .6A11.7 11.7 0 008.3 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.5-1.4-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.9 2.7 1.3 3.4 1 .1-.8.4-1.3.8-1.6-2.6-.3-5.4-1.3-5.4-5.8 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.2-3.2 0 0 1-.3 3.3 1.2 1.9-.5 3.9-.5 5.8 0 2.3-1.5 3.2-1.2 3.2-1.2.7 1.7.3 2.9.2 3.2.8.8 1.3 1.9 1.3 3.2 0 4.5-2.8 5.5-5.4 5.8.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.7 11.7 0 0012 .6Z"
+                /></svg></a
+            ><a href="https://www.linkedin.com/in/dhayalaprabu-s" aria-label="LinkedIn"
+              ><svg viewBox="0 0 24 24">
+                <rect x="1" y="1" width="22" height="22" rx="3" fill="currentColor" stroke="none" />
+                <path stroke="white" stroke-width="3" d="M6 10v8m5 0v-8m0 4q0-4 4-4t3 4v4" />
+                <circle cx="6" cy="6" r="1.6" fill="white" stroke="none" /></svg></a
+            ><a href="mailto:dhayalaprabu07@gmail.com" aria-label="Email"
+              ><svg viewBox="0 0 24 24">
+                <rect x="2" y="4" width="20" height="16" rx="3" />
+                <path d="m3 6 9 7 9-7" /></svg
+            ></a>
+          </div>
+        </div>
+        <figure class="developer">
+          <div class="character">
+            <img
+              src="developer.webp"
+              width="1254"
+              height="1254"
+              alt="Illustration of a developer in a blue hoodie wearing headphones and coding on a laptop"
+              fetchpriority="high"
+            />
+            <svg class="motion" viewBox="0 0 750 750" aria-hidden="true">
+              <defs>
+                <radialGradient id="laptopLight">
+                  <stop stop-color="#51d5ff" stop-opacity=".88" />
+                  <stop offset="1" stop-color="#2984ff" stop-opacity="0" />
+                </radialGradient>
+              </defs>
+              <g stroke="none" fill="#f29950">
+                <ellipse cx="307" cy="266" rx="6" ry="11" transform="rotate(-16 307 266)" />
+                <ellipse cx="352" cy="257" rx="9" ry="13" transform="rotate(-16 352 257)" />
+              </g>
+              <g class="look">
+                <g class="blink" stroke="none" fill="#0c0807">
+                  <ellipse cx="307" cy="266" rx="4.9" ry="9.2" transform="rotate(-16 307 266)" />
+                  <ellipse cx="352" cy="257" rx="6.1" ry="9.8" transform="rotate(-16 352 257)" />
+                </g>
+              </g>
+              <g class="shut" stroke="black" stroke-width="3.4">
+                <path d="M301 267q7 4 12 -2M344 258q9 5 17 -3" />
+              </g>
+              <path fill="#090708" stroke="none" d="M263 647l10-14 20-24 34-18 25 30-31 32-56 1z" />
+              <g fill="#ef954d" stroke="#0b0807" stroke-width="3">
+                <path
+                  class="key key1"
+                  d="M338 584 Q329 578 320 582 L294 596 Q283 602 278 615 L265 646 Q263 654 274 652 L297 615 L331 596"
+                />
+                <path
+                  class="key key2"
+                  d="M346 594L326 591 301 606 Q293 611 287 622 L271 649 Q273 657 283 653 L306 620 335 611"
+                />
+                <path
+                  class="key key3"
+                  d="M354 606L338 604 314 615 Q305 617 300 625 L285 650 Q286 657 298 653 L319 633 351 621"
+                />
+              </g>
+              <path stroke="none" fill="#ef954d" d="M312 597L331 584 382 607 353 623 321 635 331 616Z" />
+              <ellipse
+                class="shine"
+                fill="url(#laptopLight)"
+                stroke="none"
+                cx="128"
+                cy="561"
+                rx="105"
+                ry="100"
+              />
+              <path
+                d="M111 547l-19 14 19 14m34-28 19 14-19 14m-11-36-13 44"
+                fill="none"
+                stroke="#06172f"
+                stroke-width="6"
+              />
+            </svg>
+            <a class="laptop" href="#projects" aria-label="Explore projects from the laptop"
+              ><span>View projects ↓</span></a
+            >
+          </div>
+          <figcaption>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z" />
+              <circle cx="12" cy="10" r="3" /></svg
+            >Chennai, India
+          </figcaption>
+        </figure>
+      </section>
+      <section id="projects" aria-labelledby="selected">
+        <div class="stage">
+          <canvas id="core" aria-hidden="true"></canvas>
+          <h2 id="selected">Selected projects<span>.</span></h2>
+          <div class="views" role="group" aria-label="Project layout">
+            <button id="spiral" aria-pressed="true">Spiral</button
+            ><button id="grid" aria-pressed="false">Grid</button>
+          </div>
+          <div id="panel"></div>
+          <div id="markers" role="group" aria-label="Select project"></div>
+          <div class="controls">
+            <button aria-label="Previous project" id="prev">←</button><output aria-live="polite"></output
+            ><button aria-label="Next project" id="next">→</button>
+          </div>
+        </div>
+      </section>
+      <section class="wrap split" id="about">
+        <div>
+          <h2>About me<span>.</span></h2>
+          <p>I like working on the parts of an app people only notice when something goes wrong.</p>
+          <blockquote>“What happens if two people book the same slot?”</blockquote>
+          <p>
+            That question shaped how I handle bookings in DocQueue. For Chennai Smart Navigator, I ask what a
+            route planner should show when it can’t verify a platform.
+          </p>
+          <p>
+            I’m looking for an internship where I can ship useful software and learn through code reviews.
+          </p>
+          <div class="education">
+            <h3>Education</h3>
+            <div>Saveetha Engineering College<br /><strong>B.Tech. in AI &amp; Data Science</strong></div>
+            <div>Expected graduation <strong>2028</strong></div>
+          </div>
+        </div>
+        <div class="skills">
+          <h3>Languages</h3>
+          <ul>
+            <li><img loading="lazy" width="19" height="19" alt="" src="java.svg" />Java</li>
+            <li><img loading="lazy" width="19" height="19" alt="" src="python.svg" />Python</li>
+            <li><img loading="lazy" width="19" height="19" alt="" src="c.svg" />C</li>
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <ellipse cx="12" cy="5" rx="9" ry="3" />
+                <path d="M3 5v14c0 4 18 4 18 0V5M3 12c0 4 18 4 18 0" /></svg
+              >SQL
+            </li>
+            <li>
+              <img loading="lazy" width="19" height="19" alt="" src="javascript.svg" />JavaScript
+            </li>
+            <li>
+              <img loading="lazy" width="19" height="19" alt="" src="typescript.svg" />TypeScript
+            </li>
+          </ul>
+          <h3>Development</h3>
+          <ul>
+            <li><img loading="lazy" width="19" height="19" alt="" src="react.svg" />React</li>
+            <li><img loading="lazy" width="19" height="19" alt="" src="nextjs.svg" />Next.js</li>
+            <li>
+              <img loading="lazy" width="19" height="19" alt="" src="spring.svg" />Spring Boot
+            </li>
+            <li>
+              <img loading="lazy" width="19" height="19" alt="" src="fastapi.svg" />FastAPI
+            </li>
+            <li>
+              <img loading="lazy" width="19" height="19" alt="" src="postgresql.svg" />PostgreSQL
+            </li>
+            <li>
+              <img loading="lazy" width="19" height="19" alt="" src="supabase.svg" />Supabase
+            </li>
+          </ul>
+          <h3>AI &amp; computing</h3>
+          <ul>
+            <li><img src="langchain.svg" alt="" />LangChain</li>
+            <li><img src="chroma.ico" alt="" />Chroma</li>
+            <li><img loading="lazy" width="19" height="19" alt="" src="opencv.svg" />OpenCV</li>
+            <li><img src="nvidia.svg" alt="" />CUDA</li>
+          </ul>
+          <h3>Tools</h3>
+          <ul>
+            <li><img loading="lazy" width="19" height="19" alt="" src="github.svg" />GitHub</li>
+            <li><img loading="lazy" width="19" height="19" alt="" src="vscode.svg" />VS Code</li>
+            <li>
+              <img loading="lazy" width="19" height="19" alt="" src="anaconda.svg" />Anaconda
+            </li>
+          </ul>
+        </div>
+      </section>
+      <section id="contact">
+        <div class="wrap">
+          <h2>Let’s build something together<span>.</span></h2>
+          <p>Hiring an intern? Email me about the role.</p>
+          <div class="mailrow">
+            <a class="email" href="mailto:dhayalaprabu07@gmail.com">dhayalaprabu07@gmail.com</a>
+            <button id="copyEmail" aria-label="Copy email address" title="Copy email address">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="8" y="8" width="13" height="13" rx="3" />
+                <path d="M15 5V4a2 2 0 0 0-2-2H5a3 3 0 0 0-3 3v8a2 2 0 0 0 2 2h1" />
+              </svg>
+            </button>
+          </div>
+          <div id="notice" role="status"></div>
+          <div id="links"></div>
+        </div>
+      </section>
+    </main>
+    <footer class="wrap row">© 2026 Dhayalaprabu S<a href="#home">Back to top</a></footer>
+    <dialog aria-labelledby="title">
+      <button id="close" aria-label="Close project">×</button>
+      <div id="detail"></div>
+    </dialog>
+    <dialog id="cv" aria-labelledby="cvtitle">
+      <div class="cvbar">
+        <h2 id="cvtitle">Résumé</h2>
+        <a download href="Dhayalaprabu-S-Resume.pdf">Download PDF ↓</a
+        ><button aria-label="Close résumé" type="button">×</button>
+      </div>
+      <a
+        class="cvdoc"
+        href="Dhayalaprabu-S-Resume.pdf"
+        target="_blank"
+        rel="noopener"
+        aria-label="Open full résumé PDF in a new tab"
+        ><img alt="Dhayalaprabu S résumé" data-src="resume-preview.png"
+      /></a>
+    </dialog>
+  </body>
+</html>
