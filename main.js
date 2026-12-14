@@ -448,7 +448,7 @@ function initMode(fallback) {
     panel.innerHTML = work
       .map(
         (_, i) =>
-          `<article style="--accent:${colors[i]};--deep:${deep[i]}"><div class="info">${content(i)}</div><div class="art" aria-hidden="true">${i < 3 ? `<img class="screen" loading="lazy" src="${screenshots[i]}.png" alt="">` : `<svg viewBox="0 0 360 134">${motifs[i]}</svg>`}</div></article>`,
+          `<article style="--accent:${colors[i]};--deep:${deep[i]}"><div class="info">${content(i)}</div><div class="art" aria-hidden="true">${flat && i < 3 ? `<img class="screen" loading="lazy" src="${screenshots[i]}.png" alt="">` : `<svg viewBox="0 0 360 134">${motifs[i]}</svg>`}</div></article>`,
       )
       .join('')
   }
